@@ -75,7 +75,6 @@
 * `followed_id` references `users` 
 
 ## `comments`
-- include pin_id to know which pin you commented on?
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
@@ -84,6 +83,7 @@
 | content      | varchar   | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
+- include pin_id to know which pin you commented on?
 
 * `user_id` references `users` 
 * `pin_id` references `pins` 
