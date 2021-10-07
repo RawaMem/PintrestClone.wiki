@@ -8,6 +8,7 @@
 | id             | integer   | not null, primary key |
 | first_name     | string    | not null              |
 | last_name      | string    | not null              |
+| user_name      | string    | not null              |
 | email          | string    | not null, unique      |
 | hashed_password| string    | not null              |
 | created_at     | datetime  | not null              |
@@ -31,6 +32,7 @@
 |--------------|-----------|-----------------------|
 | user_id      | integer   | not null, foreign key |
 | pin_id       | integer   | not null, foreign key |
+| notified     | boolean   | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
@@ -57,18 +59,20 @@
 | id           | integer   | not null, primary key |
 | board_id     | integer   | not null, foreign key |
 | pin_id       | integer   | not null, foreign key |
+| notified     | boolean   | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
 * `board_id` references `board` 
 * `pin_id` references `pins` 
 
-## `follows`
+## `followers`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | user_id      | integer   | not null, foreign key |
 | follower_id  | integer   | not null, foreign key |
+| notified     | boolean   | not null              |
 | created at   | datetime  | not null              |
 | updated_at   | datetime  | note null             |
 
@@ -82,6 +86,7 @@
 | user_id      | integer   | not null, foreign key |
 | pin_id       | integer   | not null, foreign key |
 | content      | string    | not null              |
+| notified     | boolean   | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
@@ -94,6 +99,7 @@
 |--------------|-----------|-----------------------|
 | user_id      | integer   | not null, foreign key |
 | comment_id   | integer   | not null, foreign key |
+| notified     | boolean   | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
