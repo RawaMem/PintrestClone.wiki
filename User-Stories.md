@@ -65,7 +65,7 @@
 *When I hover over each pin, including the unorganized pin displayed on the profile page, a clickable pen icon shows up which will redirect me to the pin editing modal. In this modal, I can move the pin to a different board, or create a new board and move the pin to the newly created board. I can also delete the pin in this editing modal.
 
 ## Follows
-	###Following another user
+### Following another user
 	* As a logged in user, I want to be able to follow another user from by clicking a follow button on their profile page.
 
 	###See users that are following you
