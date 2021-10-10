@@ -1,5 +1,5 @@
 ### `Database Schema`
-![](https://cdn.discordapp.com/attachments/895061082589233163/895778954286366761/Pintrest_Clone_1.png)
+![](https://media.discordapp.net/attachments/895061082589233163/896563670325264414/Pintrest_Clone_4.png?width=825&height=663)
 
 
 ## `users`
